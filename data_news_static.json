@@ -1,8 +1,2783 @@
 {
-  "cached_at": 1797146717.0684974,
-  "generated_at": "2026-12-13T14:25:17.068502",
-  "total": 4951,
+  "cached_at": 1797304463.738883,
+  "generated_at": "2026-12-15T10:14:23.738889",
+  "total": 5000,
   "data": [
+    {
+      "tanggal": "2026-12-15T10:09:00",
+      "kode": "BVIC",
+      "no_pengumuman": "005/CORSEC-EKS/12/26",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BVIC_E023A_62168208-e510-45b0-8625-bcd1b8707130-20261215100902.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T10:07:13",
+      "kode": "DGNS",
+      "no_pengumuman": "440-K/DIR/DGNS/XII/2026",
+      "judul": "Pembelian atau penjualan saham perusahaan yang nilainya material",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DGNS_E019_ca73358a-49d9-4f12-b652-bf6365f9460a-20261215100714.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T10:04:31",
+      "kode": "IPAC",
+      "no_pengumuman": "210/ERA/XII/26",
+      "judul": "Informasi atau Fakta Material lainnya Penyampaian Bukti Iklan Perubahan dan/atau Informasi Tambahan Pernyataan Penawaran Tender Sukarela",
+      "isi": "",
+      "kategori": [
+        "PENGENDALI",
+        "TENDER",
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "good",
+      "bobot": 10,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_IPAC_E019_d7c293f3-17e3-480f-bbd7-926499b495cb-20261215100434.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T10:02:05",
+      "kode": "XMLF",
+      "no_pengumuman": "22/XMLF/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio (KOREKSI)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_XMLF_E043_757545eb-7bc5-4ad0-9e1c-2b42135b5678-20261215100207.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T09:59:49",
+      "kode": "BUDI",
+      "no_pengumuman": "114R/L/XII/2026",
+      "judul": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan (KOREKSI)",
+      "isi": "",
+      "kategori": [
+        "BUYBACK"
+      ],
+      "tipe": "good",
+      "bobot": 6,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUDI_E006_c56a563b-79ba-4157-b3da-f07d7345fe4c-20261215095951.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T09:55:45",
+      "kode": "AKPI",
+      "no_pengumuman": "LK/15122026/0002/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-15122026-5393-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T09:41:44",
+      "kode": "BINO",
+      "no_pengumuman": "413/CORSEC/BINO/XII/2026",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BINO_E023A_08237b79-14aa-48c9-8a4c-f1987213ff4c-20261215094145.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T09:38:20",
+      "kode": "BSDE",
+      "no_pengumuman": "118/IR-CS/BSD/XII/2026",
+      "judul": "Informasi Perubahan Tingkat Bunga Tidak Tetap",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BSDE_E028_20e55ed8-6855-45c1-8f1b-093d465ce38c-20261215093823.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T09:30:44",
+      "kode": "OPPM",
+      "no_pengumuman": "028/CRP/OK/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Mengenai Pelunasan Obligasi, Sukuk Mudharabah, Obligasi USD, dan Obligasi Berwawasan Lingkungan",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_OPPM_E019_5b95231f-b5f5-4418-8c6f-d239b87eb0dc-20261215093046.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T09:19:39",
+      "kode": "KBLM",
+      "no_pengumuman": "125/CS-C/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Laporan Penunjukan Akuntan Publik (AP) dan/atau Kantor Akuntan Publik (KAP) Dalam Rangka Audit Atas Informasi Keuangan Historis Tahunan pada Tahun Buku 2026",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_KBLM_E019_d7b5eb9e-dd0a-4db4-a121-9e9bc539fdb3-20261215091941.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T08:39:52",
+      "kode": "AKKU",
+      "no_pengumuman": "006/AKKU-BEI/XII/2026",
+      "judul": "Laporan Bulanan Registrasi Pemegang Efek",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_AKKU_E009_8058771b-a499-45ca-ba3d-347046350361-20261215083954.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T08:21:47",
+      "kode": "AKKU",
+      "no_pengumuman": "005/AKKU-BEI/XII/2026",
+      "judul": "Laporan Bulanan Registrasi Pemegang Efek",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_AKKU_E009_930915c2-a830-4a28-b0d3-d11c58b4c2b6-20261215082150.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T07:38:54",
+      "kode": "CSIS",
+      "no_pengumuman": "084/DIRUT-CSIS/EKS/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Perubahan Anggaran Dasar PT Bogorindo Cemerlang (“BC”) yang merupakan Entitas Anak Perseroan.",
+      "isi": "",
+      "kategori": [
+        "PERUBAHAN_USAHA"
+      ],
+      "tipe": "neutral",
+      "bobot": 6,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_CSIS_E019_47f9aa9c-de09-4cbe-a518-a18c4e6d363b-20261215073856.pdf"
+    },
+    {
+      "tanggal": "2026-12-15T07:38:50",
+      "kode": "SMRA",
+      "no_pengumuman": "LK/15122026/0001/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-15122026-1273-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T23:31:08",
+      "kode": "RUNS",
+      "no_pengumuman": "094/EXT/GSS/XII/2026",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RUNS_E023A_a016d95e-bd7d-447f-8fc7-6eb44fc33081-20261214233112.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T23:30:23",
+      "kode": "XPIN",
+      "no_pengumuman": "03119/FMS/OPS-BTIM/XII/26",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XPIN_E043_b7375243-73d4-47ad-b71c-ebf28b5a6c0e-20261214233025.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T23:28:46",
+      "kode": "XBIN",
+      "no_pengumuman": "03118/FMS/OPS-BTIM/XII/26",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XBIN_E043_71c3535e-00a2-4c11-aa99-20f12389bad0-20261214232848.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T23:27:20",
+      "kode": "R-ABFII",
+      "no_pengumuman": "03120/FMS/OPS-BTIM/XII/26",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_R-ABFII_E043_b722d6f8-5474-4b9d-b8c0-1f2cb933af09-20261214232723.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T22:48:54",
+      "kode": "XSGO",
+      "no_pengumuman": "02659/SK-OPR/XII/2026",
+      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XSGO_E042_0840a0f3-a15c-433b-a589-471304576164-20261214224856.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T22:48:16",
+      "kode": "XSGO",
+      "no_pengumuman": "02658/SK-OPR/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XSGO_E043_f0af22e5-0a09-47c8-8599-b2cb7de4fae6-20261214224817.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T22:47:41",
+      "kode": "XSGO",
+      "no_pengumuman": "02675/SK-OPR/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XSGO_E043_96c6bbdc-469d-4016-b954-48feabc7d074-20261214224742.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T22:46:27",
+      "kode": "ALII",
+      "no_pengumuman": "0402/ALI-CORSEC/XII/26",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ALII_E023A_4f26ac67-14e1-4a5e-8ff4-665657c733dc-20261214224628.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T22:15:13",
+      "kode": "DEWA",
+      "no_pengumuman": "S-082/PTDH/SEK/XII/2026",
+      "judul": "Penyampaian Materi Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DEWA_E003_cac6061a-79b8-4d79-8686-339954ec0945-20261214221515.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T22:04:09",
+      "kode": "ANDA",
+      "no_pengumuman": "Peng-P-01190/BEI.PP3/12-2026.",
+      "judul": "Pengumuman Bursa Pencatatan Saham",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ANDA_B004_f8d8d600-f8f8-4878-a5bf-b68b25fdbcf7-20261215000039.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T21:55:52",
+      "kode": "PACK",
+      "no_pengumuman": "002/CORSEC-ANHI/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Informasi Tambahan Sehubungan dengan pelaksanaan Rapat Umum Pemegang Saham Luar Biasa",
+      "isi": "",
+      "kategori": [
+        "RUPSLB"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PACK_E019_ef8a0164-3fd0-4be1-b5bb-6231898fa72d-20261214215554.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T21:54:10",
+      "kode": "TEBE",
+      "no_pengumuman": "No.063/DBL-IDX/XII/2026",
+      "judul": "Penyampaian Materi Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TEBE_E003_115fe726-f013-4604-88a6-d1d11be5f466-20261214215412.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T21:38:59",
+      "kode": "PTRO",
+      "no_pengumuman": "CORSEC/L/2026/XII-0168",
+      "judul": "Penyampaian Laporan Keuangan Interim Auditan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-b49ba48b-8ced-4b0e-9f43-df7a43421e23-1/FinancialStatement-2026-III-PTRO.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T21:30:06",
+      "kode": "OKAS",
+      "no_pengumuman": "LK/14122026/0025/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3323-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T21:05:37",
+      "kode": "DEWA",
+      "no_pengumuman": "S-081/PTDH/SEK/XII/2026",
+      "judul": "Corporate Secretary",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DEWA_E015_50ff7060-4fa8-4995-9a3e-9b483a66a000-20261214210539.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:55:54",
+      "kode": "PMUI",
+      "no_pengumuman": "1-00190/PMUI-CORP/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Dematerialisasi Efek Bersifat Ekuitas",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PMUI_E019_0ac0a6d6-4592-4eff-8e4c-17fc6fc0bff8-20261214205556.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:53:57",
+      "kode": "XMES",
+      "no_pengumuman": "26/XMES/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMES_E043_26dd1200-1e5c-4113-9e9c-7eb6cc1699c9-20261214205359.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:50:26",
+      "kode": "XMSK",
+      "no_pengumuman": "18/XMSK/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMSK_E043_8c8a35ff-0b5c-4e9c-a5f6-927c84dd7eb1-20261214205028.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:48:24",
+      "kode": "XMLF",
+      "no_pengumuman": "20/XMLF/2026",
+      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMLF_E042_2f7db27e-c22e-4482-9432-6a5ee31ae5d1-20261214204826.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:48:17",
+      "kode": "XMLF",
+      "no_pengumuman": "21/XMLF/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMLF_E043_a2426e64-d373-42fc-99ab-67a69fa6a4b6-20261214204818.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:39:46",
+      "kode": "TPIA",
+      "no_pengumuman": "291/LCM-DOC/CAP/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Siaran Pers: Menteri Perindustrian Tinjau Proyek CA-EDC Chandra Asri Group, Perkuat Hilirisasi dan Kemandirian Industri Kimia Nasional",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TPIA_E019_40a3306e-55cc-4516-ae7d-1faaa955a2f0-20261214203948.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:05:44",
+      "kode": "KRAS",
+      "no_pengumuman": "PG.06/NS-08514/Corsec-KS/XII/2026",
+      "judul": "Laporan Hasil Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_KRAS_E003_b1f4587b-a99d-4445-8be9-564991e90f63-20261214200546.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T20:00:34",
+      "kode": "UNTR",
+      "no_pengumuman": "489/CORP/9981/XII/26",
+      "judul": "Keterbukaan Informasi Transaksi Afiliasi",
+      "isi": "",
+      "kategori": [
+        "TRANSAKSI_MATERIAL"
+      ],
+      "tipe": "neutral",
+      "bobot": 6,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_UNTR_E025A_d4e70068-2e94-4f84-8f36-4990f0269fae-20261214200036.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:55:35",
+      "kode": "ANJT",
+      "no_pengumuman": "072-12/CS/ANJ/2026",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ANJT_E023A_0256bf12-84f8-4b5d-86e1-813f6f8aeee5-20261214195537.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:54:03",
+      "kode": "PGEO",
+      "no_pengumuman": "516/PGE500/2026-S0",
+      "judul": "Keterbukaan Informasi Transaksi Afiliasi",
+      "isi": "",
+      "kategori": [
+        "TRANSAKSI_MATERIAL"
+      ],
+      "tipe": "neutral",
+      "bobot": 6,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PGEO_E025A_538d26a4-a311-4255-b8be-918250df7e4b-20261214195405.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:43:12",
+      "kode": "BSWD",
+      "no_pengumuman": "069/KP-BD/SPE-IDX/AA/XII/2026",
+      "judul": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BSWD_E003_ac6ae534-6591-45c2-b09d-d404b833f714-20261214194314.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:38:05",
+      "kode": "PMUI",
+      "no_pengumuman": "1-00189/PMUI-CORP/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Dematerialisasi Efek PT Prima Multi Usaha Indonesia Tbk",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PMUI_E019_46150725-d166-4a12-8236-ccf500978e4e-20261214193807.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:32:36",
+      "kode": "MTDL",
+      "no_pengumuman": "LK/14122026/0024/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8823-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:04:13",
+      "kode": "AREA",
+      "no_pengumuman": "123/141226",
+      "judul": "Laporan Hasil Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_AREA_E003_795d4c38-ed73-4b76-970f-098358507863-20261214190415.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:01:46",
+      "kode": "TAXI",
+      "no_pengumuman": "073/ETU/CORSEC/XII/2026",
+      "judul": "Perolehan atau kehilangan kontrak penting",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TAXI_E019_9d2bcd85-eb65-4bc6-a507-75a7ba87732a-20261214190148.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T19:00:39",
+      "kode": "PACK",
+      "no_pengumuman": "005/DIR-ANHI/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Pendirian anak usaha",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PACK_E019_8c0700c3-be5a-4994-80bd-1b7fa66d69b4-20261214190040.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:48:36",
+      "kode": "BMAS",
+      "no_pengumuman": "XXXVII/1023/AA/JKT/12/2026",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BMAS_E023A_93472adc-f1b9-49d1-9f86-1e711fa70188-20261214184837.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:47:57",
+      "kode": "KDTN",
+      "no_pengumuman": "LK/14122026/0023/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-4800-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:39:19",
+      "kode": "CTTH",
+      "no_pengumuman": "131/CTT/Legal/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_CTTH_E003_dbd8d505-e891-4074-bc8c-b8c4b005a29f-20261214183921.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:39:09",
+      "kode": "NETV",
+      "no_pengumuman": "072/MDTV-OJK-BEI/Srt-Klr/CORSEC/XII/26",
+      "judul": "Pengumuman RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_NETV_E001_082056b3-b139-4e79-a407-aa4bfebcdf4f-20261214183910.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:18:06",
+      "kode": "PTPS",
+      "no_pengumuman": "0044/PTPS/IDXNET/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PTPS_E003_580fadf1-1672-4091-add7-c812806ef0aa-20261214181807.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:17:56",
+      "kode": "ATLA",
+      "no_pengumuman": "LK/14122026/0022/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0252-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:14:34",
+      "kode": "XGLD",
+      "no_pengumuman": "592/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XGLD_E043_8d8676c9-271b-478c-a8b6-b3f93a6f55eb-20261214181436.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:13:07",
+      "kode": "XISB",
+      "no_pengumuman": "581/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XISB_E043_25d2468b-faa0-407f-ac95-bfbaa3bf437f-20261214181309.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:12:08",
+      "kode": "XIPB",
+      "no_pengumuman": "591/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIPB_E043_0ac1639a-168b-44dd-824e-416ac5603d8b-20261214181209.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:12:01",
+      "kode": "PLIN",
+      "no_pengumuman": "189/LET-CorsecLGL/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Pengumuman Kepada Pemegang Saham PT Plaza Indonesia Realty, Tbk.,(“Perseroan”) yang Memiliki Saham Perseroan dalam Bentuk Warkat untuk Mengembalikan Surat Kolektif Saham Kepada Perseroan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PLIN_E019_79c1466d-a2bb-45b2-b2f2-3fc7d5bbe584-20261214181203.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:11:25",
+      "kode": "XIFE",
+      "no_pengumuman": "588/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIFE_E043_64a666eb-fe72-4f59-ab95-d25a812cb718-20261214181127.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:10:54",
+      "kode": "XIID",
+      "no_pengumuman": "587/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIID_E043_142b16b2-95be-4dc1-8072-151f7ccbebb9-20261214181055.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:10:20",
+      "kode": "XIML",
+      "no_pengumuman": "586/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIML_E043_79bfcdb3-a2b2-40b3-ac6e-af473b1b1362-20261214181021.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:08:27",
+      "kode": "XIPI",
+      "no_pengumuman": "585/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIPI_E043_8267df3a-26a7-4ae1-9682-4690517873f5-20261214180828.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:07:28",
+      "kode": "BINA",
+      "no_pengumuman": "BIP/LCS/052/1226",
+      "judul": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi Pengumuman Rencana Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (“PMTHMETD”) PT Bank Ina Perdana Tbk",
+      "isi": "",
+      "kategori": [
+        "PMTHMETD",
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "good",
+      "bobot": 9,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BINA_E019_750a2b77-833b-4354-9d81-0f1d7047ce35-20261214180730.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:06:05",
+      "kode": "PANI",
+      "no_pengumuman": "202/PIK2-PANI/BEI/CORSEC/XII/2026",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PANI_E023A_7db9244d-a086-4bd9-b09e-89437323bd4c-20261214180606.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:05:34",
+      "kode": "XIHD",
+      "no_pengumuman": "582/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIHD_E043_1dea5d3d-e608-40bc-8e5c-4840850ee72a-20261214180535.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:05:29",
+      "kode": "XISC",
+      "no_pengumuman": "580/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XISC_E043_047db5e7-7829-4786-b8f5-7726da8e8564-20261214180530.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:04:51",
+      "kode": "XIIF",
+      "no_pengumuman": "579/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIIF_E043_8bf26a1e-1c7d-4807-9e56-47d70a262c30-20261214180453.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:04:11",
+      "kode": "XISR",
+      "no_pengumuman": "578/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XISR_E043_6ef57160-0a91-4590-89dc-d52f9e7867a1-20261214180412.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:03:31",
+      "kode": "XISI",
+      "no_pengumuman": "577/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XISI_E043_91e4e677-a941-463f-82b4-c0ce0fd183e0-20261214180333.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:03:10",
+      "kode": "BMRI",
+      "no_pengumuman": "LK/14122026/0021/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-7289-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:03:02",
+      "kode": "DJPU",
+      "no_pengumuman": "Peng-HPS-00007/BEI.PP2/12-2026.",
+      "judul": "Pencatatan Awal Surat Berharga Negara",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DJPU_B011_sbn_6ba84503-4121-4631-8058-874cca29bc52-20261214180308.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:03:01",
+      "kode": "XIJI",
+      "no_pengumuman": "576/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIJI_E043_b17d3442-8fed-4a52-a402-fb4e6a212cb1-20261214180302.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:02:43",
+      "kode": "DJPU",
+      "no_pengumuman": "Peng-HLS-00021/BEI.PP2/12-2026.",
+      "judul": "Pencatatan Awal Surat Berharga Negara",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DJPU_B011_sbn_bd21e5c0-3cbe-4099-9d79-e867e4b2fe88-20261214180245.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:02:39",
+      "kode": "XIIT",
+      "no_pengumuman": "574/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIIT_E043_55558d4a-3b52-489b-a360-9738f99291c4-20261214180240.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:02:27",
+      "kode": "INET",
+      "no_pengumuman": "Peng-P-01305/BEI.PP2/12-2026",
+      "judul": "Pencatatan Saham Tambahan dan Konversi",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_INET_B003_bf25fb51-7fc6-4761-b59a-4d1694e12f06-20261215000027.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:02:21",
+      "kode": "R-LQ45X",
+      "no_pengumuman": "573/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_R-LQ45X_E043_ff20fced-760e-4d26-97c3-6155401be017-20261214180222.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:02:14",
+      "kode": "MANG",
+      "no_pengumuman": "Peng-P-01286/BEI.PP1/12-2026",
+      "judul": "Pencatatan Saham Tambahan dan Konversi",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MANG_B003_bc05c71e-e139-48bb-96f5-41e126ba1683-20261215000030.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:01:36",
+      "kode": "BALI",
+      "no_pengumuman": "Peng-JTO-00097/BEI.PP2/12-2026",
+      "judul": "Pengumuman Jatuh Tempo Obligasi",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BALI_B012_df7ed1d0-6a69-4907-adfa-846fae11b611-20261215000001.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:01:23",
+      "kode": "R-ABFII",
+      "no_pengumuman": "Peng-P-01303/BEI.PP2/12-2026",
+      "judul": "Pencatatan Tambahan ETF",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_R-ABFII_B017_2c3ad446-f19c-41dd-9599-ceddbf6384eb-20261215000021.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:01:01",
+      "kode": "ISAP",
+      "no_pengumuman": "Peng-P-01304/BEI.PP2/12-2026",
+      "judul": "Pencatatan Saham Tambahan dan Konversi",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ISAP_B003_2e462001-e9a9-4069-b57b-7aba0ea8531e-20261215000027.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:00:35",
+      "kode": "R-LQ45X",
+      "no_pengumuman": "Peng-P-01285/BEI.PP1/12/2026",
+      "judul": "Pencatatan Tambahan ETF",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_R-LQ45X_B017_5f4fdff0-d3db-415e-8ca8-16255459d1b3-20261215000030.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:00:23",
+      "kode": "XTRA",
+      "no_pengumuman": "3476A/OPR-FA/XII/2026.TRAM",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XTRA_E043_9c2a0504-4e4b-43be-8535-26c37ad1f468-20261214180025.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T18:00:20",
+      "kode": "XMGB",
+      "no_pengumuman": "Peng-P-01190/BEI.PP3/12-2026",
+      "judul": "Pencatatan Tambahan ETF",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_XMGB_B017_b8b61e63-d1d6-477f-a3ba-18db94d973fc-20261215000021.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:53:30",
+      "kode": "MDKA",
+      "no_pengumuman": "Peng-JTO-00109/BEI.PP1/12-2026",
+      "judul": "Pengumuman Jatuh Tempo Obligasi",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MDKA_B012_7a68631d-49a6-4dfc-a975-e18af943af29-20261215000026.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:46:20",
+      "kode": "XBID",
+      "no_pengumuman": "001/XBID/14/12/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XBID_E043_ed262164-5da2-426f-b103-87ade1aaa038-20261214174622.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:45:23",
+      "kode": "XBLQ",
+      "no_pengumuman": "001/XBLQ/14/12/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XBLQ_E043_3f44c7eb-a812-4ff7-84bf-78d77784bebf-20261214174524.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:44:38",
+      "kode": "XBSK",
+      "no_pengumuman": "001/XBSK/14/12/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XBSK_E043_1c86b16d-ee6a-49e8-9982-f722cd26e7cb-20261214174439.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:44:02",
+      "kode": "XKID",
+      "no_pengumuman": "141226/nav/xkid",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XKID_E043_a6fcae7a-1ca5-43dd-8e9d-4e1ffff15466-20261214174403.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:40:37",
+      "kode": "XKMS",
+      "no_pengumuman": "141226/nav/xkms",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XKMS_E043_1bd4f3d7-d9b0-4a32-bf6c-38d0b0883b7e-20261214174038.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:37:49",
+      "kode": "XKIV",
+      "no_pengumuman": "141226/nav/xkiv",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XKIV_E043_df73d5e3-ff4b-44b2-9520-850475cce9fa-20261214173750.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:36:24",
+      "kode": "CSMI",
+      "no_pengumuman": "001/OL-CSM/DIR/XII/2026/PE",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_CSMI_E003_47efa5fd-a18b-499f-ade9-3187d1c3b3c7-20261214173626.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:35:33",
+      "kode": "BREN",
+      "no_pengumuman": "114/BREN/Corps/XII/2026",
+      "judul": "Laporan Hasil Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BREN_E003_e4f0bbda-0ae8-4e26-a395-6028deeaca1b-20261214173535.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:30:42",
+      "kode": "XMGB",
+      "no_pengumuman": "2869/MAJORIS/XII/2026",
+      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMGB_E042_afdb8492-2a33-4571-b6eb-83b7207df8ee-20261214173043.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:30:33",
+      "kode": "XMGB",
+      "no_pengumuman": "2870/MAJORIS/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMGB_E043_91769aed-0339-4662-a3f1-138deb9996b7-20261214173034.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:29:20",
+      "kode": "NSSS",
+      "no_pengumuman": "LK/14122026/0020/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-1913-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:27:11",
+      "kode": "HALO",
+      "no_pengumuman": "667/HJ-Tbk/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Penyampaian Bukti Iklan Ringkasan Risalah Rapat Umum Pemegang Saham Luar Biasa PT Haloni Jane Tbk",
+      "isi": "",
+      "kategori": [
+        "RUPSLB"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HALO_E019_bbf0f996-0ff9-4692-99ed-a6add938814a-20261214172712.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:24:37",
+      "kode": "XILV",
+      "no_pengumuman": "14A/IIM-XILV/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XILV_E043_1a1884ed-25f3-43ec-99ed-d1fc39b8c44f-20261214172438.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:24:14",
+      "kode": "XMIG",
+      "no_pengumuman": "2871/MAJORIS/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMIG_E043_43cd3e92-bfc5-4efc-93e1-42f6567c2ab4-20261214172416.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:23:51",
+      "kode": "BKSL",
+      "no_pengumuman": "LK/14122026/0019/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-2987-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:22:29",
+      "kode": "BINA",
+      "no_pengumuman": "BIP/LCS/051/1226",
+      "judul": "Ringkasan Risalah RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BINA_E013_fc7be17b-d783-4063-b2e6-43be3594331e-20261214172231.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:21:43",
+      "kode": "XDIF",
+      "no_pengumuman": "S-35/2373/DANIN/FAC",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XDIF_E043_50a39e6d-51e6-4905-b594-7474f9728f55-20261214172144.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:21:27",
+      "kode": "XPLQ",
+      "no_pengumuman": "14/XPLQ/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XPLQ_E043_a0132bfe-ed4f-4fb3-bac4-9fd2a106b01c-20261214172128.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:20:40",
+      "kode": "XPSG",
+      "no_pengumuman": "14/XPSG/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XPSG_E043_c0f38795-9d18-4288-b9db-872eefe9ac9f-20261214172041.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:20:01",
+      "kode": "XSSK",
+      "no_pengumuman": "1662/OPS/SAM/XII/26",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XSSK_E043_0bbdbc0a-e3b4-40b9-a7ad-e1c51815f23f-20261214172002.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:19:16",
+      "kode": "XPTD",
+      "no_pengumuman": "234/NAV-XPTD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XPTD_E043_19955b4f-640b-4ea9-9281-8c561ae2c155-20261214171918.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:19:06",
+      "kode": "XCEG",
+      "no_pengumuman": "235/ETFXCEG/14122026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XCEG_E043_374c60d8-2b85-4222-b465-e09417bfa102-20261214171908.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:18:56",
+      "kode": "JMAS",
+      "no_pengumuman": "775/JMA-DIR/XII/2026",
+      "judul": "Penyampaian Laporan Keuangan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_JMAS_E019_8e4378b3-b7f3-468e-a15a-4cf0d627e98a-20261214171858.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:18:53",
+      "kode": "XPFT",
+      "no_pengumuman": "14/XPFT/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XPFT_E043_dad821e2-3acc-473a-ab3d-3411a0f2210d-20261214171854.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:18:02",
+      "kode": "XDES",
+      "no_pengumuman": "S-35/2372/DANIN/FAC",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XDES_E043_b45d4634-918b-4b7c-a4cc-f154086e8d09-20261214171803.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:17:35",
+      "kode": "SOSS",
+      "no_pengumuman": "S.052/XII/2026/CORPSEC",
+      "judul": "Penyampaian Materi Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SOSS_E003_cadb1418-7ee7-4981-a3fa-1da68487000a-20261214171736.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:17:28",
+      "kode": "XPDV",
+      "no_pengumuman": "14/XPDV/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XPDV_E043_c4d46293-e3b7-43d9-902b-afc706fe06f1-20261214171729.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:15:18",
+      "kode": "RELI",
+      "no_pengumuman": "LK/14122026/0018/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8875-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:15:07",
+      "kode": "BIKE",
+      "no_pengumuman": "2026/302R/XI/BIKE/MK",
+      "judul": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
+      "isi": "",
+      "kategori": [
+        "RUPSLB"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BIKE_E002_6fd65086-daae-4c2f-a306-7896e9e86340-20261214171508.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:13:49",
+      "kode": "BIKE",
+      "no_pengumuman": "2026/287R/XI/BIKE/MK",
+      "judul": "Pengumuman RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BIKE_E001_b018c7de-d003-4cc4-82f4-38235660b555-20261214171351.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:13:10",
+      "kode": "HALO",
+      "no_pengumuman": "663/HJ-Tbk/XII/2026",
+      "judul": "Ringkasan Risalah RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HALO_E013_94723f87-3cb7-4039-a29a-ff1de9c2361d-20261214171312.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:08:00",
+      "kode": "INOV",
+      "no_pengumuman": "0085/SP-Legal/INO-TGR/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INOV_E019_a6279bec-25cd-4b73-923e-7d9e95ae59c3-20261214170802.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:03:48",
+      "kode": "BESS",
+      "no_pengumuman": "652/BNM-PST/XII/2026",
+      "judul": "Laporan Bulanan Registrasi Pemegang Efek",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BESS_E009_4fc847b2-1e0e-4a7d-89af-705a0c348ec0-20261214170351.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:00:55",
+      "kode": "OASA",
+      "no_pengumuman": "LK/14122026/0017/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3018-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T17:00:13",
+      "kode": "MSJA",
+      "no_pengumuman": "MSJA-IDX/1226/002",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MSJA_E003_16e08fb2-fc1a-4cc3-8d5a-fc45084ac196-20261214170015.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:59:13",
+      "kode": "R-ABFII",
+      "no_pengumuman": "03110/FMS/OPS-BTIM/XII/26",
+      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_R-ABFII_E042_c5e7b466-8d7b-460f-89fd-e4370e1c4a8e-20261214165915.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:59:10",
+      "kode": "BKDP",
+      "no_pengumuman": "39/BDP/CORSEC/XII/2026",
+      "judul": "Penyampaian Materi Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BKDP_E003_cd6aa829-7859-4f07-b80d-cd58bda89865-20261214165912.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:57:46",
+      "kode": "MDRN",
+      "no_pengumuman": "038/MDRN/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MDRN_E003_e9421af0-9e7e-404b-92d5-24a46660bb7a-20261214165748.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:49:40",
+      "kode": "INKP",
+      "no_pengumuman": "078/CRP/IK/XII/2026-4",
+      "judul": "Pemeringkatan Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E030_1c2f61d2-5592-4449-b923-a3bc970dcb38-20261214164943.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:48:52",
+      "kode": "MSIN",
+      "no_pengumuman": "319/MDE-CORSEC/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MSIN_E003_be72b06f-7e03-401f-9963-b5770d0fbb80-20261214164854.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:45:41",
+      "kode": "XCLQ",
+      "no_pengumuman": "INS/047/CAM/OPS/12/26",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XCLQ_E043_fc14a4cc-ba20-4acf-9284-1f2259e9cf94-20261214164542.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:44:49",
+      "kode": "DR",
+      "no_pengumuman": "023/EQD/RHB/12/2026",
+      "judul": "Laporan Jumlah Waran Terstruktur Beredar",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DR_E087_34e307c1-d32e-471a-bd4d-2d589c7151e3-20261214164452.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:41:55",
+      "kode": "DOID",
+      "no_pengumuman": "360/BIG/CORSEC/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Hasil Penyelenggaraan Rapat Umum Pemegang Obligasi dan Rapat Umum Pemegang Sukuk Ijarah oleh PT Bukit Makmur Mandiri Utama.",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DOID_E019_4333a702-f536-4ab9-b44f-206d3f59a51f-20261214164156.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:35:35",
+      "kode": "HD",
+      "no_pengumuman": "00010/E087/KGI/12/2026",
+      "judul": "Laporan Jumlah Waran Terstruktur Beredar",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HD_E087_86279e67-702c-4304-924f-d724690bb356-20261214163538.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:29:43",
+      "kode": "GJTL",
+      "no_pengumuman": "076/CCI/CORS/GT/XII/2026",
+      "judul": "Internal Audit",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_GJTL_E015_efd65e10-63dd-43f0-a111-c55798ebbc3f-20261214162944.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:27:44",
+      "kode": "MNCN",
+      "no_pengumuman": "076-BEI/MNC-CS/INT/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MNCN_E003_adc3fac5-c579-4d93-abc4-c2244b6329e3-20261214162746.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:22:03",
+      "kode": "BQ",
+      "no_pengumuman": "SWS/DO/464/KISI-BEI/XII/2026",
+      "judul": "Laporan Jumlah Waran Terstruktur Beredar",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E087_ead81380-83b3-4415-9706-6d312eda3ee4-20261214162205.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:20:57",
+      "kode": "XBGS",
+      "no_pengumuman": "001/XBGS/14/12/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XBGS_E043_930dae75-b31a-4069-ae20-ff392ab7cde1-20261214162058.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:15:12",
+      "kode": "INKP",
+      "no_pengumuman": "078/CRP/IK/XII/2026-3",
+      "judul": "Pemeringkatan Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E030_1fc2dee1-84bf-49b1-8688-3721df02dfed-20261214161514.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:12:16",
+      "kode": "YU",
+      "no_pengumuman": "001/CGSI/DIGBIZ-SW/141226",
+      "judul": "Laporan Jumlah Waran Terstruktur Beredar",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_YU_E087_159a8e54-36c8-47a7-a8c7-e5b20fee42b1-20261214161218.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:08:06",
+      "kode": "WICO",
+      "no_pengumuman": "011/WICO/Corsec/XII/2026",
+      "judul": "Aksi Korporasi - Rencana Transaksi Material Dengan Persetujuan RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS",
+        "TRANSAKSI_MATERIAL"
+      ],
+      "tipe": "neutral",
+      "bobot": 6,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E0X1_45678824-b91d-463d-a01a-f01aa795521d-20261214160808.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:07:52",
+      "kode": "ZP",
+      "no_pengumuman": "038/ECD-MSI/XII/2026",
+      "judul": "Laporan Jumlah Waran Terstruktur Beredar",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ZP_E087_79686534-9523-43df-a440-666993277075-20261214160757.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:01:13",
+      "kode": "XIHD",
+      "no_pengumuman": "583/IPIM-RD/XII/2026",
+      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIHD_E042_52d2eded-459c-47d0-bec8-5ac50bddee8a-20261214160114.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T16:00:12",
+      "kode": "XIPI",
+      "no_pengumuman": "584/IPIM-RD/XII/2026",
+      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIPI_E042_2d520853-86c0-4538-84d7-8b363590512f-20261214160013.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:58:48",
+      "kode": "XRDN",
+      "no_pengumuman": "589/IPIM-RD/XII/2026",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XRDN_E043_36f31841-4094-4e09-b8b2-9a9335618f97-20261214155849.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:57:48",
+      "kode": "BTEL",
+      "no_pengumuman": "Peng-UK-00047/BEI.PLP/12-2026",
+      "judul": "Perubahan Efek Bersifat Ekuitas Dalam Pemantauan Khusus",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BTEL_B031_dd8569fc-b46e-478a-b57a-af78611e5841-20261215000002.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:57:45",
+      "kode": "INKP",
+      "no_pengumuman": "078/CRP/IK/XII/2026-2",
+      "judul": "Pemeringkatan Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E030_389edc52-0c17-4f08-9513-30038573cfa6-20261214155746.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:57:25",
+      "kode": "",
+      "no_pengumuman": "Peng-PK-00077/BEI.PLP/12-2026.",
+      "judul": "Efek Bersifat Ekuitas Dalam Pemantauan Khusus",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_B031_8b12024c-0a40-4b19-b670-6b1ffc047786-20261215000008.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:57:24",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0016/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-5721-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:55:12",
+      "kode": "XRDN",
+      "no_pengumuman": "590/IPIM-RD/XII/2026",
+      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XRDN_E042_dad0b1f3-6082-4369-8369-822b6df932ca-20261214155514.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:55:06",
+      "kode": "XKGS",
+      "no_pengumuman": "141226/nav/xkgs",
+      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XKGS_E043_b3592c8f-ca4b-49e0-8484-9d880a9c177d-20261214155507.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:34:14",
+      "kode": "RDTX",
+      "no_pengumuman": "168/RV/XII/2026",
+      "judul": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+      "isi": "",
+      "kategori": [
+        "DIVIDEN"
+      ],
+      "tipe": "good",
+      "bobot": 6,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RDTX_E007_c3b9510f-d0ce-4c93-9eec-8d0d28785437-20261214153416.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:33:22",
+      "kode": "INRU",
+      "no_pengumuman": "716/TPL-P/XII/26EReport",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INRU_E023A_a8cef85a-70c1-4d70-a2fa-8279310a951e-20261214153324.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:30:18",
+      "kode": "POOL",
+      "no_pengumuman": "LK/14122026/0015/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-9313-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:29:14",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0014/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-5744-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:22:41",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0013/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-1052-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:13:20",
+      "kode": "HDFA",
+      "no_pengumuman": "210/LCS/BEI/XII/2026",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HDFA_E023A_6db05858-7931-4f99-a5ef-d5eca6d0cf97-20261214151322.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:06:23",
+      "kode": "INKP",
+      "no_pengumuman": "078/CRP/IK/XII/2026-1",
+      "judul": "Pemeringkatan Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E030_4f12bb3f-72d7-43df-8526-afd7b34431cc-20261214150625.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:02:04",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0012/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-4637-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T15:00:46",
+      "kode": "IRSX",
+      "no_pengumuman": "202/IRSX-BEI/XII/2026",
+      "judul": "Laporan Hasil Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_IRSX_E003_3e13482a-26b8-4a08-a0d8-70e4ef176708-20261214150049.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:48:35",
+      "kode": "ISSP",
+      "no_pengumuman": "181R/XII/CS-ISSP/2026",
+      "judul": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Dematerialisasi Efek Bersifat Ekuitas",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ISSP_E019_84ece8f1-6b60-4fe3-b4e1-0e58d21de925-20261214144836.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:46:08",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0011/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-9926-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:39:06",
+      "kode": "TCID",
+      "no_pengumuman": "168/SEKR/HN/XII/26",
+      "judul": "Keterbukaan Informasi Transaksi Afiliasi",
+      "isi": "",
+      "kategori": [
+        "TRANSAKSI_MATERIAL"
+      ],
+      "tipe": "neutral",
+      "bobot": 6,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TCID_E025A_ffe1b2c3-4445-4691-8708-dd34f6fd087c-20261214143908.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:37:48",
+      "kode": "PANS",
+      "no_pengumuman": "302/DIR-PS/XI/2026.",
+      "judul": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
+      "isi": "",
+      "kategori": [
+        "RUPSLB"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PANS_E002_8d3e6acd-5362-4288-a914-99afc8eabeff-20261214143750.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:33:15",
+      "kode": "BOLD",
+      "no_pengumuman": "BUMA/DIR/2026/XII/0964/SKLR",
+      "judul": "Informasi atau Fakta Material lainnya Penyampaian Hasil RUPSI atas Sukuk Ijarah I BUMA Tahun 2025",
+      "isi": "",
+      "kategori": [
+        "RUPS",
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_c0f3b42a-88e7-46e4-ab15-97711eb1223f-20261214143317.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:30:53",
+      "kode": "BRMS",
+      "no_pengumuman": "LK/14122026/0010/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-9155-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:29:21",
+      "kode": "CYBR",
+      "no_pengumuman": "LK/14122026/0009/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-6590-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:29:19",
+      "kode": "PANS",
+      "no_pengumuman": "287/DIR-PS/XI/2026.",
+      "judul": "Pengumuman RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PANS_E001_8f5538a3-6704-4e2f-8014-80b7ddcc6b1b-20261214142921.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:29:04",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0008/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-9848-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:27:20",
+      "kode": "BAJA",
+      "no_pengumuman": "147/SCB/OJK/IDX/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Pelaksanaan Pengumuman Dematerialisasi Efek Bersifat Ekuitas",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BAJA_E019_113379da-1043-4574-b2c9-1fa9e12ce44a-20261214142722.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:26:58",
+      "kode": "BOLD",
+      "no_pengumuman": "BUMA/DIR/2026/XII/0963/SKLR",
+      "judul": "Informasi atau Fakta Material lainnya Penyampaian Hasil RUPO atas Obligasi III BUMA Tahun 2025",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_0b1a6223-e369-4dab-b962-d90a72cc83d4-20261214142700.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:20:24",
+      "kode": "LCKM",
+      "no_pengumuman": "2026.224/XII/LCKGK",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_LCKM_E003_6aa1d68e-f6d2-4959-8365-0a2ee7616466-20261214142025.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:12:34",
+      "kode": "DR",
+      "no_pengumuman": "022/EQD/RHB/12/2026",
+      "judul": "Informasi atau Fakta Material lainnya",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DR_E019_1c02f379-e359-4e8a-bd84-c298c63aecbd-20261214141236.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:10:39",
+      "kode": "ISSP",
+      "no_pengumuman": "LK/14122026/0007/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3213-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:09:06",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0006/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-1177-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T14:06:50",
+      "kode": "ARTI",
+      "no_pengumuman": "074/RPE-CORSEC/OJK/IDX/XII/2026",
+      "judul": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ARTI_E002_8ac22355-751d-43ba-b0a7-847e58c8de26-20261214140652.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:56:11",
+      "kode": "SMFP",
+      "no_pengumuman": "S3120-S3121",
+      "judul": "Informasi atau Fakta Material lainnya Laporan Bulanan EBA-SP SMF-BMRI01 Periode November 2026",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMFP_E019_70a09aa3-3eb5-43e4-bf7d-b5dda98e0e9c-20261214135613.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:55:48",
+      "kode": "SMFP",
+      "no_pengumuman": "S3124-S3125",
+      "judul": "Informasi atau Fakta Material lainnya Laporan Bulanan EBA-SP SMF-BTN05 Periode November 2026",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMFP_E019_7b50a719-8d53-4241-a1c2-5929aedbc2cb-20261214135550.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:55:24",
+      "kode": "SMFP",
+      "no_pengumuman": "S3128-S3129",
+      "judul": "Informasi atau Fakta Material lainnya Laporan Bulanan EBA-SP SMF-BTN06 Periode November 2026",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMFP_E019_95a38df8-e155-4e0f-8536-ebe89fa35f92-20261214135525.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:54:56",
+      "kode": "SMFP",
+      "no_pengumuman": "S3126-S3127",
+      "judul": "Informasi atau Fakta Material lainnya Laporan Bulanan EBA-SP SMF-BTN07 Periode November 2026",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMFP_E019_639d2093-fe12-4506-9b7a-03d23ff6ed7c-20261214135458.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:54:25",
+      "kode": "SMFP",
+      "no_pengumuman": "S3122-S3123",
+      "judul": "Informasi atau Fakta Material lainnya Laporan Bulanan EBA-SP SMF-BTN08 Periode November 2026",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMFP_E019_1fe68274-796a-499a-a1ad-0a708aef228d-20261214135427.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:53:57",
+      "kode": "SMFP",
+      "no_pengumuman": "S3118-S3119",
+      "judul": "Informasi atau Fakta Material lainnya Laporan Bulanan EBAS-SP SMF-BRIS01 Periode November 2026",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMFP_E019_2efdb1dc-c5b1-4c06-9cc5-79076144e307-20261214135359.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:53:38",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0005/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3824-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:49:39",
+      "kode": "PKPK",
+      "no_pengumuman": "081/DIR-PKPK/XII/2026",
+      "judul": "Ringkasan Risalah RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PKPK_E013_63622ff0-85a5-4688-81a8-07020a2eb3a0-20261214134941.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:42:37",
+      "kode": "ARTI",
+      "no_pengumuman": "073/RPE-CORSEC/OJK/IDX/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ARTI_E003_ccf1bcad-f6ef-4a09-befa-eb2fbb619965-20261214134239.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:40:13",
+      "kode": "LOPI",
+      "no_pengumuman": "LK/14122026/0004/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-2425-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:33:35",
+      "kode": "EPMT",
+      "no_pengumuman": "L840/EPM/CSEC/XII/2026",
+      "judul": "Penyampaian Materi Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_EPMT_E003_cc1f040f-a555-4e19-a34c-4497ed5967d7-20261214133337.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:30:30",
+      "kode": "WICO",
+      "no_pengumuman": "010/WICO/Corsec/XII/2026",
+      "judul": "Pengumuman RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E001_015f3240-94a5-406e-887f-20f5b2e8a921-20261214133031.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:30:26",
+      "kode": "BAPI",
+      "no_pengumuman": "15/BAPI/XII/2026",
+      "judul": "Penyampaian Materi Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BAPI_E003_0876f0fa-18c1-4baa-91eb-6aa57f3df67f-20261214133028.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:20:06",
+      "kode": "BSSB",
+      "no_pengumuman": "SR/841/R/DTR/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Surat Pelunasan Obligasi",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BSSB_E019_0bb48515-a7c6-48fe-bd00-4899568dba3e-20261214132008.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:18:01",
+      "kode": "MTSM",
+      "no_pengumuman": "470/MR-MTSM/CORSEC/XII/2026.",
+      "judul": "Laporan Hasil Public Expose - Tahunan (KOREKSI)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MTSM_E003_bac8e8cc-daf9-4f91-9445-b75b783bd365-20261214131804.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:16:01",
+      "kode": "CMPP",
+      "no_pengumuman": "AAID/CORSEC/12-2026/044",
+      "judul": "Informasi atau Fakta Material lainnya Dematerialisasi Efek PT AirAsia Indonesia Tbk",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_CMPP_E019_595b7974-27b2-4c10-9c42-14d705c06791-20261214131603.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:15:45",
+      "kode": "CMPP",
+      "no_pengumuman": "AAID/CORSEC/12-2026/043",
+      "judul": "Laporan Hasil Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_CMPP_E003_9b0f3554-7b56-49d4-b29a-a4b237da9a7a-20261214131547.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T13:14:58",
+      "kode": "MTSM",
+      "no_pengumuman": "470/MR-MTSM/CORSEC/XII/2026",
+      "judul": "Laporan Hasil Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MTSM_E003_60b85fba-9689-45b2-b658-036843f896a7-20261214131459.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T12:59:14",
+      "kode": "IOTF",
+      "no_pengumuman": "024/EKS/SSM/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan (KOREKSI)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_IOTF_E003_0d778055-1bc1-49b9-b134-1be9190f7254-20261214125916.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T12:20:21",
+      "kode": "PJHB",
+      "no_pengumuman": "001/PJHB/PR/12/2026",
+      "judul": "Informasi atau Fakta Material lainnya Siaran Pers -Keterbukaan Informasi kepada Publik dan Otoritas Jasa Keuangan sehubungan dengan Informasi atau Fakta Material",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PJHB_E019_bbeb98a5-da0f-4f8a-99da-1461a40b27e3-20261214122022.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T12:14:50",
+      "kode": "PMUI",
+      "no_pengumuman": "1-00188/PMUI-CORP/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material atas Penandatanganan Fasilitas Pinjaman",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PMUI_E019_252b9f30-a1d1-4849-8186-7ac2f2d472bc-20261214121452.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:58:22",
+      "kode": "GRPM",
+      "no_pengumuman": "1-201/GRPM-CORP/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material atas Penandatanganan Fasilitas Pinjaman",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_GRPM_E019_d456cba3-f406-4eb7-ab0d-b7a854da7749-20261214115824.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:49:16",
+      "kode": "BOLD",
+      "no_pengumuman": "BUMA/DIR/2026/XII/0960/SKLR",
+      "judul": "Informasi atau Fakta Material lainnya Pengumuman Hasil Keputusan Rapat Umum Pemegang Obligasi III BUMA Tahun 2025 &amp; Pengumuman Hasil Keputusan Rapat Umum Pemegang Sukuk Ijarah I BUMA Tahun 2025",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_139691dd-a547-4725-9a11-e07666758b82-20261214114918.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:45:50",
+      "kode": "PCAR",
+      "no_pengumuman": "LK/14122026/0003/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8250-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:43:47",
+      "kode": "INKP",
+      "no_pengumuman": "078CRP/IK/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Penyampaian Sertifikat PEFINDO Tentang Pemantauan Pemeringkatan atas ObligasiBerkelanjutan, Obligasi USD Berkelanjutan dan Sukuk Mudharabah Berkelanjutan PT Indah Kiat Pulp &amp; Paper Tbk",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_a14205e4-ab28-4301-802b-857bdb0351b9-20261214114349.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:37:14",
+      "kode": "HIFI",
+      "no_pengumuman": "046A/COS/XII/2026",
+      "judul": "Pemeringkatan Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HIFI_E030_aa3d8f9f-1fe1-41cd-9ed6-2ac383890441-20261214113716.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:32:21",
+      "kode": "SIPD",
+      "no_pengumuman": "085/Corp-CS-K/XII/26",
+      "judul": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SIPD_E023A_f9f14608-c219-4d79-8352-b2c186ab5174-20261214113223.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:14:05",
+      "kode": "BAPI",
+      "no_pengumuman": "14/BAPI/XII/2026",
+      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BAPI_E003_16558aa0-4808-4155-a7da-de43f4e80135-20261214111406.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:07:37",
+      "kode": "INKP",
+      "no_pengumuman": "101/IKPP-DIR/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Penyampaian Informasi Tambahan dan/atau Perbaikan atas Informasi Tambahan Ringkas dalam rangka Penawaran Umum Berkelanjutan Obligasi Berkelanjutan VI Indah Kiat Pulp &amp; Paper Tahap IV Tahun 2026, Sukuk Mudharabah Berkelanjutan V Indah Kiat Pulp &amp; Paper Tahap IV Tahun 2026 dan Obligasi USD Berkelanjutan III Indah Kiat Pulp &amp; Paper Tahap III Tahun 2026",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_cde3cdaf-7e0b-4b9c-9b46-292b45372190-20261214110740.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T11:00:00",
+      "kode": "B-BMTP",
+      "no_pengumuman": "Peng-00087/BEI.ANG/12-2026",
+      "judul": "Pengumuman Persetujuan Partisipan Penerima Laporan Transaksi Efek (PLTE) PT Bank Mandiri Taspen (B-BMTP)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/pabPush20261214035959/Peng-00087_BEI.ANG_12-2026.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:57:06",
+      "kode": "MAPI",
+      "no_pengumuman": "L146/EA/MAPI/E001/RUPS/OJK/1226",
+      "judul": "Pengumuman RUPS",
+      "isi": "",
+      "kategori": [
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MAPI_E001_5add192a-205d-4bd2-8f8a-2fe80b274481-20261214105708.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:54:20",
+      "kode": "KICI",
+      "no_pengumuman": "158/KIC-CS/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_KICI_E019_82723343-18eb-411f-aa1a-cd1025100378-20261214105421.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:48:47",
+      "kode": "POST",
+      "no_pengumuman": "328/TreasuryandTax/12/2026",
+      "judul": "Informasi atau Fakta Material lainnya PENGUMUMAN RAPAT UMUM PEMEGANG OBLIGASI(“RUPO”) OBLIGASI I POS INDONESIA TAHUN 2022",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_POST_E019_2b956849-d680-4b93-bbdb-d7f6d2824353-20261214104849.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:38:39",
+      "kode": "ARKO",
+      "no_pengumuman": "LK/14122026/0002/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0200-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:37:47",
+      "kode": "AKPI",
+      "no_pengumuman": "LK/14122026/0001/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8268-00.pdf-0.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:32:26",
+      "kode": "FUTR",
+      "no_pengumuman": "120/FUTR-OJK/RUPS/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya PENGUMUMAN PENUNDAAN RAPAT UMUM PEMEGANG SAHAM LUAR BIASA (“RUPSLB”)",
+      "isi": "",
+      "kategori": [
+        "RUPSLB",
+        "RUPS"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_FUTR_E019_81abc770-73e5-406c-9935-3fc7adca4fb0-20261214103227.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:28:35",
+      "kode": "TALF",
+      "no_pengumuman": "841/TA/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya PENGUMUMAN KEPADA PEMEGANG SAHAM",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TALF_E019_c7be0506-7903-4155-8f89-db2cb05a3202-20261214102837.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T10:06:26",
+      "kode": "SMII",
+      "no_pengumuman": "S-1417/SMI/DOK/1126..",
+      "judul": "Penyampaian Prospektus dan / atau Term SheetPerbaikan Informasi Tambahan Penawaran Umum Berkelanjutan Obligasi Berkelanjutan V Sarana Multi Infrastruktur Tahap III dan Sukuk Mudharabah Berkelanjutan IV Sarana Multi Infrastruktur Tahap II Tahun 2026",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMII_E021_bae95e92-b497-4856-8a8d-0dec70a61661-20261214100628.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T09:54:30",
+      "kode": "ASRM",
+      "no_pengumuman": "1488/DIR/Corp.Sec/XII/2026",
+      "judul": "Penyampaian Materi Public Expose - Tahunan",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ASRM_E003_152467c1-288c-4e67-a286-ce30d6f4132a-20261214095432.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T09:30:57",
+      "kode": "BOLD",
+      "no_pengumuman": "BUMA/DIR/2026/XII/0952/SKLR",
+      "judul": "Informasi atau Fakta Material lainnya Penempatan Peringkat Kredit Perseroan dalam Status Rating Watch Negative oleh PT Fitch Ratings Indonesia",
+      "isi": "",
+      "kategori": [
+        "PENGHARGAAN"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_ee255cc7-293a-41e3-a4e1-b31ab9eb0fac-20261214093058.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T09:19:24",
+      "kode": "BQ",
+      "no_pengumuman": "SWS/CA/463/KISI-BEI/XII/2026",
+      "judul": "Penyesuaian Structured Warrant atas Aksi Korporasi Saham Underlying (KOREKSI)",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E082_ad65554e-20fb-441f-8d50-ac863528c613-20261214091925.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T09:17:34",
+      "kode": "BQ",
+      "no_pengumuman": "SWS/KI/462/KISI-BEI/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E019_995ebbb2-be7d-4611-a80e-8454afba6585-20261214091736.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T09:17:23",
+      "kode": "BQ",
+      "no_pengumuman": "SWS/CA/461/KISI-BEI/XII/2026",
+      "judul": "Penyesuaian Structured Warrant atas Aksi Korporasi Saham Underlying",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E082_e9565cf9-be54-4b37-9e82-b9e37dee10d2-20261214091725.pdf"
+    },
+    {
+      "tanggal": "2026-12-14T07:31:57",
+      "kode": "ATIC",
+      "no_pengumuman": "0102/LO-CS/ATI/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya Pelunasan Pokok Obligasi Konversi Anabatic Tahun 2018",
+      "isi": "",
+      "kategori": [
+        "AKSI_KORPORASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 4,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ATIC_E019_65009a04-4b38-4d9d-9f02-57ed3debbedc-20261214073159.pdf"
+    },
+    {
+      "tanggal": "2026-12-13T22:08:35",
+      "kode": "RANS",
+      "no_pengumuman": "069/CORSEC/REI/XII/2026",
+      "judul": "Informasi atau Fakta Material lainnya",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261213_RANS_E019_ec5d62a4-07ff-4d6b-bdfb-0b04866a0380-20261213220837.pdf"
+    },
+    {
+      "tanggal": "2026-12-13T21:41:38",
+      "kode": "KDTN",
+      "no_pengumuman": "LK/13122026/0001/1",
+      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+      "isi": "",
+      "kategori": [
+        "PUBLIKASI"
+      ],
+      "tipe": "neutral",
+      "bobot": 2,
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13122026-7841-00.pdf-0.pdf"
+    },
     {
       "tanggal": "2026-12-13T10:30:02",
       "kode": "MKNT",
@@ -469,7 +3244,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_XRDN_B017_62df879e-4a52-4e21-ad27-1be67630d089-20261211190516.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XRDN_B017_62df879e-4a52-4e21-ad27-1be67630d089-20261214000014.pdf"
     },
     {
       "tanggal": "2026-12-11T19:04:55",
@@ -508,7 +3283,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_YU_B029_warran_94fa1712-7fd8-4065-8b52-01f87d3362e0-20261211190457.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_YU_B029_warran_94fa1712-7fd8-4065-8b52-01f87d3362e0-20261214112343.pdf"
     },
     {
       "tanggal": "2026-12-11T18:58:11",
@@ -1548,7 +4323,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_XMES_B017_ed28458a-57e4-44b1-9749-4e0e2086d151-20261211164007.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMES_B017_ed28458a-57e4-44b1-9749-4e0e2086d151-20261214000002.pdf"
     },
     {
       "tanggal": "2026-12-11T16:39:52",
@@ -1561,7 +4336,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_INET_B003_d16e41bc-a938-488e-bc0d-6e0c671d28aa-20261211163953.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INET_B003_d16e41bc-a938-488e-bc0d-6e0c671d28aa-20261214000024.pdf"
     },
     {
       "tanggal": "2026-12-11T16:39:38",
@@ -1574,7 +4349,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_XMGB_B017_b7b53413-c142-4b03-ba29-3e72b7c24842-20261211163940.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XMGB_B017_b7b53413-c142-4b03-ba29-3e72b7c24842-20261214000020.pdf"
     },
     {
       "tanggal": "2026-12-11T16:39:28",
@@ -1587,7 +4362,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_XIJI_B017_182cee3e-d49d-4266-a5c1-90dd9453d9b8-20261211163930.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_XIJI_B017_182cee3e-d49d-4266-a5c1-90dd9453d9b8-20261214000007.pdf"
     },
     {
       "tanggal": "2026-12-11T16:39:17",
@@ -1600,7 +4375,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_R-ABFII_B017_cc16a297-0ba7-412c-99d9-cd84619f7f3f-20261211163918.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_R-ABFII_B017_cc16a297-0ba7-412c-99d9-cd84619f7f3f-20261214000013.pdf"
     },
     {
       "tanggal": "2026-12-11T16:39:05",
@@ -1613,7 +4388,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BMAS_B003_0579a8df-59d2-4695-b039-1b302d3d34a4-20261211163907.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BMAS_B003_0579a8df-59d2-4695-b039-1b302d3d34a4-20261214000013.pdf"
     },
     {
       "tanggal": "2026-12-11T16:38:52",
@@ -1691,7 +4466,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_DJPU_B012_98ac6ba0-a2eb-4871-8fb0-12221d27b663-20261211163801.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DJPU_B012_98ac6ba0-a2eb-4871-8fb0-12221d27b663-20261214000030.pdf"
     },
     {
       "tanggal": "2026-12-11T16:37:49",
@@ -1704,7 +4479,7 @@
       ],
       "tipe": "neutral",
       "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_OPPM_B012_8df2f348-7f44-47bb-925c-1063c0da6d24-20261211163751.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_OPPM_B012_8df2f348-7f44-47bb-925c-1063c0da6d24-20261214000028.pdf"
     },
     {
       "tanggal": "2026-12-11T16:37:38",
@@ -1717,7 +4492,7 @@
       ],
       "tipe": "neutral",
       "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SMII_B012_8d68252d-6ebc-4c10-97cb-89039b15665b-20261211163740.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMII_B012_8d68252d-6ebc-4c10-97cb-89039b15665b-20261214000020.pdf"
     },
     {
       "tanggal": "2026-12-11T16:37:24",
@@ -1730,7 +4505,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ISAP_B003_3beb2ff6-2333-4263-9d2c-da7fcc0487de-20261211163725.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ISAP_B003_3beb2ff6-2333-4263-9d2c-da7fcc0487de-20261214000026.pdf"
     },
     {
       "tanggal": "2026-12-11T16:36:37",
@@ -27274,19 +30049,6 @@
       "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_POST_E019_f08cbed8-e01a-427f-9ff3-91cd4ce310a5-20261203201426.pdf"
     },
     {
-      "tanggal": "2026-12-03T19:50:07",
-      "kode": "HGII",
-      "no_pengumuman": "LK/03122026/0019/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-03122026-4239-00.pdf-0.pdf"
-    },
-    {
       "tanggal": "2026-12-03T19:40:30",
       "kode": "XMSK",
       "no_pengumuman": "11/XMSK/2026",
@@ -29547,7 +32309,7 @@
       ],
       "tipe": "neutral",
       "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PNGO_E015_41d0033b-ab9b-4dfb-ade3-775ecaa08b92-20261203124848.pdf"
+      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PNGO_E015_41d0033b-ab9b-4dfb-ade3-775ecaa08b92-20261214000006.pdf"
     },
     {
       "tanggal": "2026-12-03T12:31:51",
@@ -62296,2127 +65058,6 @@
       "tipe": "neutral",
       "bobot": 2,
       "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ddf2c38e37_f334660a86.pdf"
-    },
-    {
-      "tanggal": "2026-11-16T13:38:27",
-      "kode": "XIPI",
-      "no_pengumuman": "723/IPIM-RD/XI/2026",
-      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/756fc48266_e418a3ec80.pdf"
-    },
-    {
-      "tanggal": "2026-11-16T10:55:42",
-      "kode": "RAAM",
-      "no_pengumuman": "LK/16112026/0003/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-16112026-8597-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-16T09:45:16",
-      "kode": "NSSS",
-      "no_pengumuman": "LK/16112026/0002/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-16112026-6081-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-16T09:40:19",
-      "kode": "MTLA",
-      "no_pengumuman": "LK/16112026/0001/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-16112026-0581-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T13:28:54",
-      "kode": "INAI",
-      "no_pengumuman": "049r/INAI-CS/XI/2026",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/422753f756_d500513b0f.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T12:43:17",
-      "kode": "SMBR",
-      "no_pengumuman": "000816/HM.04/EKS/10000914/SMBR/11.2026",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/3b558c9b5a_dad85ec97f.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T12:43:15",
-      "kode": "ARMY",
-      "no_pengumuman": "083/ARMY/DIR/XI/2026",
-      "judul": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/0f87884111_0c7abdd87f.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T12:15:00",
-      "kode": "WBSA",
-      "no_pengumuman": "226/Dir-BLI/XI/2026",
-      "judul": "Laporan Hasil Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ecc9dd1b39_91d9dde176.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T12:08:48",
-      "kode": "SPTO",
-      "no_pengumuman": "SPTO-021/OJKIDX/2026",
-      "judul": "Jadwal Dividen Tunai Interim",
-      "isi": "",
-      "kategori": [
-        "DIVIDEN"
-      ],
-      "tipe": "good",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/eec805de86_d2a4a37f7c.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T09:48:05",
-      "kode": "CHEM",
-      "no_pengumuman": "047/CHEM-CORSEC/XI/2026",
-      "judul": "Laporan Hasil Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b5cea0014e_d77a2efa60.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T09:20:00",
-      "kode": "BIKE",
-      "no_pengumuman": "2026/296/XI/BIKE/MK",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/cf4536c0c5_d3c9a375c6.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T09:00:39",
-      "kode": "BLTA",
-      "no_pengumuman": "037/BLT/IRD/XI/2026",
-      "judul": "Laporan Hasil Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/50541393ec_fd4d55f41e.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T08:20:29",
-      "kode": "SMRA",
-      "no_pengumuman": "0742/XI/DIR/SMRA/26",
-      "judul": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/402eef1e33_2d72df847a.pdf"
-    },
-    {
-      "tanggal": "2026-11-15T07:41:45",
-      "kode": "COIN",
-      "no_pengumuman": "IKS/CS/079/XI/2026",
-      "judul": "Laporan dan Pengumuman Informasi atau Fakta Material",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ea615d3e32_3d51f4103d.pdf"
-    },
-    {
-      "tanggal": "2026-11-14T23:23:59",
-      "kode": "MERI",
-      "no_pengumuman": "MERI/13.11.2026/107",
-      "judul": "Penjelasan atas Volatilitas Transaksi",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/3aaf584c22_c1ce634e09.pdf"
-    },
-    {
-      "tanggal": "2026-11-14T13:13:42",
-      "kode": "PGEO",
-      "no_pengumuman": "480/PGE500/2026-S0",
-      "judul": "Pertamina Geothermal Energy dan Lintasarta Bersinergi Dukung Percepatan Digitalisasi Berdaulat Berbasis AI",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/bf3dc8785d_c763fe1659.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T23:43:48",
-      "kode": "R-ABFII",
-      "no_pengumuman": "02778/AM/OPS-BTIM/XI/26",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c5b845d45a_75a3d7c6b3.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T23:14:09",
-      "kode": "BEER",
-      "no_pengumuman": "LK/13112026/0015/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-5114-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T23:12:14",
-      "kode": "WINR",
-      "no_pengumuman": "LK/13112026/0014/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-2960-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T22:15:46",
-      "kode": "XPIN",
-      "no_pengumuman": "02776/AM/OPS-BTIM/XI/26",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/222e39dd39_ada14f9fae.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T22:15:31",
-      "kode": "XBIN",
-      "no_pengumuman": "02775/AM/OPS-BTIM/XI/26",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/7f7fbb6a28_e5d5726f5d.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T22:06:03",
-      "kode": "MGLV",
-      "no_pengumuman": "024/NexAI/Corsec/XI/2026",
-      "judul": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/cb177fcb25_b3d4d01299.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:54:06",
-      "kode": "INPP",
-      "no_pengumuman": "052/INPP-CS/XI/2026",
-      "judul": "Transaksi Afiliasi",
-      "isi": "",
-      "kategori": [
-        "TRANSAKSI_MATERIAL"
-      ],
-      "tipe": "neutral",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/cc6d6ba0c2_2dfe9c616b.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:44:42",
-      "kode": "MDIA",
-      "no_pengumuman": "0059/CORSEC/MDIA/XI/2026",
-      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/9386e21a8f_770a05faf3.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:38:25",
-      "kode": "VIVA",
-      "no_pengumuman": "0111/GLRCC/VMA/XI/2026",
-      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a1eb7dcda6_69cf2d0229.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:23:55",
-      "kode": "DGNS",
-      "no_pengumuman": "049/CORSEC/DGNS/XI/2026",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c9a6d53c83_836cf3dc18.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:20:44",
-      "kode": "VIVA",
-      "no_pengumuman": "0110/GLRCC/VMA/XI/2026",
-      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2610031d81_5bcffcfeb5.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:16:23",
-      "kode": "VIVA",
-      "no_pengumuman": "0109/GLRCC/VMA/XI/2026",
-      "judul": "Perubahan Jadwal Rapat Umum Pemegang Saham Luar Biasa (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/fb3b045d58_d4132de68a.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:14:32",
-      "kode": "VIVA",
-      "no_pengumuman": "0108/GLRCC/VMA/XI/2026",
-      "judul": "Perubahan Jadwal Rapat Umum Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d5086ecf3f_b7ff862bbb.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T21:13:31",
-      "kode": "TRUE",
-      "no_pengumuman": "187/TD/XI/2026",
-      "judul": "Penyampaian Materi Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a0bc916592_eca4527c24.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:55:35",
-      "kode": "NSSS",
-      "no_pengumuman": "LK/13112026/0013/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-9922-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:52:29",
-      "kode": "IKAI",
-      "no_pengumuman": "LK/13112026/0012/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-1383-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:51:57",
-      "kode": "RLCO",
-      "no_pengumuman": "LK/13112026/0011/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-1786-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:46:21",
-      "kode": "FILM",
-      "no_pengumuman": "LK/13112026/0010/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-7900-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:45:56",
-      "kode": "IKAI",
-      "no_pengumuman": "LK/13112026/0009/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-3071-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:36:25",
-      "kode": "XMSK",
-      "no_pengumuman": "078/XMSK/08/26",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c8517b4a65_22b60d10b3.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:33:58",
-      "kode": "BOGA",
-      "no_pengumuman": "105/BOG-Corsec/XI/2026",
-      "judul": "Pemberitahuan atas Prospektus Ringkas dalam rangka Penawaran Umum Berkelanjutan Kepada Pemodal Profesional Sukuk Mudharabah Berkelanjutan I Bintang Oto GlobalTahap I Tahun 2026",
-      "isi": "",
-      "kategori": [
-        "AKSI_KORPORASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/de1c08b78d_8f119a98d7.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:32:01",
-      "kode": "SMSM",
-      "no_pengumuman": "0335/SS/XI/26",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8ceacd1dfb_f5868f2d2b.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:31:27",
-      "kode": "XMLF",
-      "no_pengumuman": "1244/RDXMLF/IDX/MMI-2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4a9157dc4a_14d7cad40b.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:27:45",
-      "kode": "XMES",
-      "no_pengumuman": "045/XMES/10/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/9e0702e62a_2cc0f51980.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:22:47",
-      "kode": "HRME",
-      "no_pengumuman": "071/HRME/IDX/XI/2026",
-      "judul": "Penjelasan atas Volatilitas Transaksi",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/391be5e2e2_9e2ded51b8.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T20:22:19",
-      "kode": "HRME",
-      "no_pengumuman": "070/HRME-CORSEC/XI/2026",
-      "judul": "Bahwa HMJ mengaku selaku pemenang lelang eksekusi atas asset Perseroan yang menjadi jaminan atas kewajiban Perseroan kepada PT Bank Mandiri (Persero) Tbk.",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/840efe9581_83f965f5ff.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T19:25:15",
-      "kode": "DOID",
-      "no_pengumuman": "321/BIG/CORSEC/XI/2026",
-      "judul": "BUMA International Group Pertahankan Perbaikan Operasional pada 9M26 Meski Faktor Eksternal di Luar Kendali Menekan Kinerja Kuartal Ketiga",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ea558d37fb_787263f1dd.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T19:06:01",
-      "kode": "DOID",
-      "no_pengumuman": "311/BIG/CORSEC/XI/2026",
-      "judul": "Penyampaian Laporan Keuangan Interim Yang Tidak Diaudit",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261113192132-64346-0/FinancialStatement-2026-III-DOID.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:45:27",
-      "kode": "SHID",
-      "no_pengumuman": "030R/CS-HSJI/XI/2026",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b745f84047_c54ecdd501.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:44:04",
-      "kode": "SHID",
-      "no_pengumuman": "028RR/CS-HSJI/X/2026",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/7aa97c51f2_3a287c858c.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:34:36",
-      "kode": "DJPU",
-      "no_pengumuman": "Peng-HPS-00004/BEI.PP2/11-2026",
-      "judul": "Pengumuman Bursa Pencatatan Surat Berharga Negara",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f553176883_a931b1047a.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:34:08",
-      "kode": "XIID",
-      "no_pengumuman": "Peng-P-01242/BEI.PP1/11-2026",
-      "judul": "Pengumuman Bursa Pencatatan Tambahan ETF",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/538cf76b60_415a5e94dc.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:33:46",
-      "kode": "FIFA",
-      "no_pengumuman": "Peng-JTO-00102/BEI.PP1/11-2026",
-      "judul": "Jatuh Tempo Obligasi / Sukuk Korporasi",
-      "isi": "",
-      "kategori": [
-        "AKSI_KORPORASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/455f921d4a_36b66923c1.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:31:46",
-      "kode": "WOMF",
-      "no_pengumuman": "1236XIDIRWOM2026",
-      "judul": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/436fe866a8_e6378f4b3c.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:29:32",
-      "kode": "XDES",
-      "no_pengumuman": "S-35/2206/BRI-MI/ITO",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8f3a499045_6a5b84a2a0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:28:10",
-      "kode": "XDIF",
-      "no_pengumuman": "S-35/2207/BRI-MI/ITO",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8f8b66e9c8_6a462a5020.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:18:44",
-      "kode": "CC",
-      "no_pengumuman": "Peng-00081/BEI.ANG/11-2026",
-      "judul": "Pengumuman Persetujuan Saham yang Dikuotasikan Liquidity Provider PT Mandiri Sekuritas (CC)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/pabPush20261113111843/Peng-00081_BEI.ANG_11-2026.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:14:07",
-      "kode": "XPDV",
-      "no_pengumuman": "13/XPDV/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/78258b139c_924dd01d1c.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:13:18",
-      "kode": "XGLD",
-      "no_pengumuman": "667/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/fdbc07617e_c9aeb77439.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:13:14",
-      "kode": "XPFT",
-      "no_pengumuman": "13/XPFT/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/882ed41436_75ee6309f5.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:12:38",
-      "kode": "XPSG",
-      "no_pengumuman": "13/XPSG/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a91f16d22f_20dd6e9499.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:11:52",
-      "kode": "XSSK",
-      "no_pengumuman": "1511/OPS/SAM/XI/26",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/0f84926b1e_e3329a7781.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:11:46",
-      "kode": "XPLQ",
-      "no_pengumuman": "13/XPLQ/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e67120b669_3ebb90bfc5.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:07:00",
-      "kode": "XSGO",
-      "no_pengumuman": "02434/SK-OPR/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/6d7a5c9be7_857e5bef57.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:01:46",
-      "kode": "SANF",
-      "no_pengumuman": "609/LSANF/BOD/XI/2026",
-      "judul": "Perubahan Pengurus",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b81d39e781_5634b9f74b.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T18:01:30",
-      "kode": "BNII",
-      "no_pengumuman": "S.2026.271/MBI/DIRCOMPLIANCE",
-      "judul": "Transaksi Afiliasi",
-      "isi": "",
-      "kategori": [
-        "TRANSAKSI_MATERIAL"
-      ],
-      "tipe": "neutral",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e6da0d4a0c_5f9baec8e7.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:58:41",
-      "kode": "XISB",
-      "no_pengumuman": "660/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e5d4a74e78_711a19586e.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:56:17",
-      "kode": "HAJJ",
-      "no_pengumuman": "091/ABT-CSL/XI/26",
-      "judul": "Penyampaian Materi Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/93b09b99b8_bab37e1f4a.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:55:00",
-      "kode": "XIML",
-      "no_pengumuman": "663/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/3ff60c5a2f_0b6309b9be.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:54:32",
-      "kode": "XIPI",
-      "no_pengumuman": "662/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/db922b6677_cef59b927f.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:54:08",
-      "kode": "XIHD",
-      "no_pengumuman": "661/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/89a7d63768_506809f58a.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:53:35",
-      "kode": "XISC",
-      "no_pengumuman": "659/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/fad194fd94_aaca0cd60d.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:53:13",
-      "kode": "R-LQ45X",
-      "no_pengumuman": "651/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/148e033ee7_deb08fa12c.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:53:10",
-      "kode": "XIIF",
-      "no_pengumuman": "658/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/772733a2e1_6fa87d18fe.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:52:36",
-      "kode": "XIID",
-      "no_pengumuman": "664/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/9c1f1f2a07_d60045700c.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:52:28",
-      "kode": "XISR",
-      "no_pengumuman": "657/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/191b7a2f08_768b16f2c5.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:52:08",
-      "kode": "XIFE",
-      "no_pengumuman": "665/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/fda76905c2_58d3333bae.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:52:03",
-      "kode": "XISI",
-      "no_pengumuman": "656/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4a16294efb_048a64bde9.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:51:09",
-      "kode": "XIPB",
-      "no_pengumuman": "666/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ea279abe31_ff7c450565.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:49:29",
-      "kode": "PRDA",
-      "no_pengumuman": "197./CORSEC/EKS/XI/2026",
-      "judul": "Laporan Hasil Pelaksanaan Pembelian Kembali Saham",
-      "isi": "",
-      "kategori": [
-        "BUYBACK"
-      ],
-      "tipe": "good",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b4a7e527fe_970eb5d82e.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:47:20",
-      "kode": "YU",
-      "no_pengumuman": "001/CGSI/DIGBIZ-SW/131126",
-      "judul": "Laporan Jumlah Structured Warrant Beredar",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/39af39bcdd_35a21a557f.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:45:40",
-      "kode": "XTRA",
-      "no_pengumuman": "3204A/OPR-FA/XI/2026.TRAM",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/55e8e7f8dd_1c912af615.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:41:04",
-      "kode": "R-ABFII",
-      "no_pengumuman": "02772/AM/OPS-BTIM/XI/26",
-      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f4268a3a97_bb79c4f997.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:36:53",
-      "kode": "MKNT",
-      "no_pengumuman": "047/MKNT/EXT/BEI/XI/2026",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c07881b017_76a1b25905.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:32:14",
-      "kode": "HMSP",
-      "no_pengumuman": "133/CLD/HMS/XI/2026",
-      "judul": "Penyampaian Materi Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/70fcebb9d3_7793cef2e6.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:26:35",
-      "kode": "XKIV",
-      "no_pengumuman": "131126/nav/xkiv",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a3a86d8e87_be45ece62e.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:22:55",
-      "kode": "BEEF",
-      "no_pengumuman": "B-055/Skor/CORSEC/ETT/XI/2026",
-      "judul": "Kolaborasi PT Estika Tata Tiara Tbk, Berdikari & Seara - JBS Group Perkuat Industri Protein Indonesia",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ae538d95ef_ff58255c7c.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:22:30",
-      "kode": "TAMA",
-      "no_pengumuman": "088/LTS-CORSEC/XI/2026",
-      "judul": "Penyampaian Bukti Iklan Panggilan RUPS",
-      "isi": "",
-      "kategori": [
-        "RUPS"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/7f28ef057c_7dd834eb83.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:22:15",
-      "kode": "XKMS",
-      "no_pengumuman": "131126/nav/xkms",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/abc85bd8c1_16c13abce8.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:21:56",
-      "kode": "KOTA",
-      "no_pengumuman": "352/DMSP/XI/2026",
-      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/5b92fab3d7_5ec7fe5eb8.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:19:12",
-      "kode": "XCEG",
-      "no_pengumuman": "214/ETFXCEG/13112026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4ff1b41bc6_5fcf73a85f.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:18:34",
-      "kode": "XKID",
-      "no_pengumuman": "131126/nav/xkid",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/70d944a8d5_6db02375b7.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:18:11",
-      "kode": "XPTD",
-      "no_pengumuman": "213/NAV-XPTD/XI/26",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/fa24be0dd6_f09032c9a5.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:17:01",
-      "kode": "OLIV",
-      "no_pengumuman": "1311202603/CORSEC/ANG/XI/2026",
-      "judul": "Penyampaian Bukti Iklan Panggilan RUPS",
-      "isi": "",
-      "kategori": [
-        "RUPS"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/19d60356ff_61a926fbac.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:16:52",
-      "kode": "XMIG",
-      "no_pengumuman": "2532/MAJORIS/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4a1f28d4fc_b50caf6c82.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:11:21",
-      "kode": "TAMA",
-      "no_pengumuman": "087/LTS-CORSEC/XI/2026",
-      "judul": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/92e51fe067_ea33aa6fa7.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T17:08:20",
-      "kode": "XMGB",
-      "no_pengumuman": "2531/MAJORIS/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b058cd35cb_7890987b8e.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:48:53",
-      "kode": "AMAR",
-      "no_pengumuman": "87/SRT-CS/XI/2026",
-      "judul": "Perubahan Pengurus",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/88e81894d7_7fa5e89acb.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:46:53",
-      "kode": "HD",
-      "no_pengumuman": "00011/E087/KGI/11/2026",
-      "judul": "Laporan Jumlah Structured Warrant Beredar",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d1a61dd995_8c6d2fe9a3.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:44:57",
-      "kode": "BMAS",
-      "no_pengumuman": "XXXVII/967/AA/JKT/11/2026",
-      "judul": "Transaksi Afiliasi",
-      "isi": "",
-      "kategori": [
-        "TRANSAKSI_MATERIAL"
-      ],
-      "tipe": "neutral",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/5c44931dc2_97b8751446.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:42:20",
-      "kode": "BRMS",
-      "no_pengumuman": "131/BRM-Corsec/XI/2026",
-      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/75415c98aa_34a2a7e5aa.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:39:54",
-      "kode": "STTP",
-      "no_pengumuman": "070/STTP-CS/XI/2026-R-068/STTP-CS/XI/2026",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/965e768120_875a94b4d4.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:33:46",
-      "kode": "SRTG",
-      "no_pengumuman": "LK/13112026/0008/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-8762-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:30:07",
-      "kode": "DR",
-      "no_pengumuman": "025/EQD/RHB/11/2026",
-      "judul": "Laporan Jumlah Structured Warrant Beredar",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/cfe35933bf_e65c271ba0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:29:48",
-      "kode": "BQ",
-      "no_pengumuman": "SWS/DO/421/KISI-BEI/XI/2026",
-      "judul": "Laporan Jumlah Structured Warrant Beredar",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/82dde0f204_fffd7e1641.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:24:49",
-      "kode": "XKGS",
-      "no_pengumuman": "131126/nav/xkgs",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/577a8f360f_5420afc0e1.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:11:24",
-      "kode": "ARTA",
-      "no_pengumuman": "004/AV/XI/2026-CSC",
-      "judul": "Perubahan Komite Audit",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/943d879a3d_b3b83463ae.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:09:01",
-      "kode": "CASS",
-      "no_pengumuman": "194/XI/2026/CORS",
-      "judul": "Perubahan Struktur Pemegang Saham",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/3d2fefa88a_12dbfde091.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:05:40",
-      "kode": "WIRG",
-      "no_pengumuman": "186/CORSEC/WIRG/XI/2026",
-      "judul": "Keterbukaan Informasi atas Penerimaan Permohonan Pengunduran Diri sebagai Anggota Direksi dan selaku Direktur Utama PT WIR ASIA Tbk (Perseroan)",
-      "isi": "",
-      "kategori": [
-        "RESIGN"
-      ],
-      "tipe": "warning",
-      "bobot": 5,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/3f9970a5a9_be63243b0e.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T16:05:39",
-      "kode": "KINO",
-      "no_pengumuman": "LK/13112026/0007/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-0240-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T15:55:16",
-      "kode": "BBKP",
-      "no_pengumuman": "25243/COSE/XI/2026",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f13c138fe1_d31aac6ae0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T15:08:22",
-      "kode": "SMLE",
-      "no_pengumuman": "0111/P-DIR/SMLE/XI/2026",
-      "judul": "Penjelasan atas Volatilitas Transaksi",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/63c09ad171_d3e419d7cc.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T14:53:46",
-      "kode": "WOMF",
-      "no_pengumuman": "681XICS2026",
-      "judul": "Pembatalan Rapat Umum Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d24cb3f298_029d47443d.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T14:52:46",
-      "kode": "NAYZ",
-      "no_pengumuman": "089/01/DIR/HBS/XI/2026",
-      "judul": "Laporan Hasil Penawaran Tender Wajib atas saham PT Hassana Boga Sejahtera Tbk oleh Saiko Consultancy Pte. Ltd. melalui PT Saiko Consultancy Grand",
-      "isi": "",
-      "kategori": [
-        "PENGENDALI",
-        "TENDER",
-        "AKSI_KORPORASI"
-      ],
-      "tipe": "good",
-      "bobot": 10,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/7cdab06247_4d873a4824.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T14:47:17",
-      "kode": "GMFI",
-      "no_pengumuman": "GMF/DT/SPE-2032/26",
-      "judul": "Perubahan dan/atau Tambahan Informasi atas Keterbukaan Informasi kepada Pemegang Saham PT Garuda Maintenance Facility Aero Asia Tbk Sehubungan dengan Rencana Penambahan Modal dengan Memberikan Hak Memesan Efek Terlebih Dahulu III",
-      "isi": "",
-      "kategori": [
-        "AKSI_KORPORASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/51ba95c8a7_6d705731cb.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T14:37:43",
-      "kode": "MDLA",
-      "no_pengumuman": "LK/13112026/0006/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-9755-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T14:12:10",
-      "kode": "OLIV",
-      "no_pengumuman": "1311202602/CORSEC/ANG/XI/2026",
-      "judul": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/65cb4f3358_a56d140418.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T14:09:30",
-      "kode": "CASS",
-      "no_pengumuman": "193/XI/2026/CORS",
-      "judul": "Penyampaian Bukti Iklan Keterbukaan Informasi terkait Perubahan Struktur Kepemilikan Saham PT Cahaya Aero Services Tbk (Perseroan)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a21e184dcc_630634676f.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T14:08:36",
-      "kode": "BJTM",
-      "no_pengumuman": "065/26/CSE/CMAI/Srt",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/deb9fbadd1_28ff9ee89b.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T13:41:40",
-      "kode": "PTPP",
-      "no_pengumuman": "290/EXT/PP/CORSEC/2026",
-      "judul": "Penyampaian Bukti Iklan Pemberitahuan Hasil Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan PT PP (Persero) Tbk",
-      "isi": "",
-      "kategori": [
-        "AKSI_KORPORASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/403d9a853f_cccf43a1f2.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T13:37:26",
-      "kode": "XRDN",
-      "no_pengumuman": "670/IPIM-RD/XI/2026",
-      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/153d0ac9f9_3fcfdda34d.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T13:36:42",
-      "kode": "XGLD",
-      "no_pengumuman": "668/IPIM-RD/XI/2026",
-      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/35be5e630c_aabc145b99.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T13:35:45",
-      "kode": "R-LQ45X",
-      "no_pengumuman": "652/IPIM-RD/XI/2026",
-      "judul": "Laporan Jumlah Peredaran Unit Penyertaan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e8b054475c_a69bfa9f62.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T13:20:13",
-      "kode": "WIKA",
-      "no_pengumuman": "SE.01.00/A.CORSEC.00372/2026",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/db1e2f35dd_a706ffe988.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T12:53:54",
-      "kode": "JMAS",
-      "no_pengumuman": "710/JMA-DIR/XI/2026",
-      "judul": "Penyampaian Bukti Iklan Pemberitahuan RUPS",
-      "isi": "",
-      "kategori": [
-        "RUPS"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/5bd13fd69e_539a208ee7.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T12:48:35",
-      "kode": "WOMF",
-      "no_pengumuman": "1237XIDIRWOM2026",
-      "judul": "Penyampaian Bukti Iklan Pemberitahuan RUPS",
-      "isi": "",
-      "kategori": [
-        "RUPS"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ba47b85a66_650859a4e2.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T12:30:05",
-      "kode": "BOLD",
-      "no_pengumuman": "BUMA/DIR/2026/XI/0853",
-      "judul": "Perubahan Peringkat Kredit Perseroan oleh PT Fitch Ratings Indonesia",
-      "isi": "",
-      "kategori": [
-        "PENGHARGAAN"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c55d36f21b_f9d5cd8514.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T12:12:53",
-      "kode": "KMDS",
-      "no_pengumuman": "057/KMDS/CORSEC/XI/2026",
-      "judul": "Jadwal Dividen Tunai Interim",
-      "isi": "",
-      "kategori": [
-        "DIVIDEN"
-      ],
-      "tipe": "good",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d3e60194e7_253d58afcb.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:57:29",
-      "kode": "BMAS",
-      "no_pengumuman": "XXXVII/963/AA/JKT/11/2026",
-      "judul": "Transaksi Afiliasi",
-      "isi": "",
-      "kategori": [
-        "TRANSAKSI_MATERIAL"
-      ],
-      "tipe": "neutral",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/6f2fce1cec_412f8865fd.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:43:47",
-      "kode": "XBGS",
-      "no_pengumuman": "001/XBGS/13/11/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a246c349c1_4288b2946a.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:40:24",
-      "kode": "XBSK",
-      "no_pengumuman": "001/XBSK/13/11/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d0a5bd56c8_54fed47ee6.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:35:28",
-      "kode": "XBID",
-      "no_pengumuman": "001/XBID/13/11/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/172e215ed6_67e3c3b1b2.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:34:53",
-      "kode": "XBLQ",
-      "no_pengumuman": "001/XBLQ/13/11/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/5d2ac63a2c_fedc741bf7.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:34:35",
-      "kode": "PKPK",
-      "no_pengumuman": "LK/13112026/0005/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-2092-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:28:47",
-      "kode": "PNBS",
-      "no_pengumuman": "No.205/DIR/EXT/XI/2026",
-      "judul": "Penyampaian Materi Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a85b831a9f_31fbbe63c1.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:26:29",
-      "kode": "DRMA",
-      "no_pengumuman": "LK/13112026/0004/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-2999-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:14:55",
-      "kode": "UCID",
-      "no_pengumuman": "535/COR-SEC/UCID/XI/2026",
-      "judul": "Penyampaian Bukti Iklan Pemberitahuan RUPS",
-      "isi": "",
-      "kategori": [
-        "RUPS"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e2232371bc_eba70d43e1.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T11:05:45",
-      "kode": "JMAS",
-      "no_pengumuman": "709/JMA-DIR/XI/2026",
-      "judul": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Tahunan",
-      "isi": "",
-      "kategori": [
-        "RUPS"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/9f3e4e4d1e_c70c1937e0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:55:02",
-      "kode": "XIJI",
-      "no_pengumuman": "655/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/cc797f408f_618105bd8f.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:54:29",
-      "kode": "XIIT",
-      "no_pengumuman": "653/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/917e253f7e_f7699b13c1.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:51:55",
-      "kode": "OPPM",
-      "no_pengumuman": "026/CRP/OK/XI/2026",
-      "judul": "Laporan Hasil Pemeringkatan Pemeringkatan Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2794b56d39_c1d1da958a.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:45:00",
-      "kode": "OPPM",
-      "no_pengumuman": "025/CRP/OK/XI/2026",
-      "judul": "Laporan Hasil Pemeringkatan Pemeringkatan Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e071fc3ef8_1a5e66d37b.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:30:20",
-      "kode": "KICI",
-      "no_pengumuman": "149/KIC-CS/XI/2026",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4774200045_df395dcd02.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:24:55",
-      "kode": "GTRA",
-      "no_pengumuman": "450/GT-DIRUT/XI/2026",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/ce87d8d8da_55cf7f49e2.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:17:34",
-      "kode": "XRDN",
-      "no_pengumuman": "669/IPIM-RD/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d4eb640b78_6e49e01257.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:15:25",
-      "kode": "XILV",
-      "no_pengumuman": "13A/IIM-XILV/XI/2026",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/73dd901922_766a43852d.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:10:57",
-      "kode": "",
-      "no_pengumuman": "Peng-CK-00081/BEI.PLP/11-2026",
-      "judul": "Pencabutan Efek Bersifat Ekuitas Dari Pemantauan Khusus",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/3c890e8caa_997b17d859.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T10:02:01",
-      "kode": "XCLQ",
-      "no_pengumuman": "INS/058/CAM/OPS/11/26",
-      "judul": "Laporan Harian atas Nilai Aktiva Bersih dan Komposisi Portofolio",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d3de709c4d_7ae5fe5da1.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:59:43",
-      "kode": "BAJA",
-      "no_pengumuman": "136/SCB/OJK/IDX/XI/2026",
-      "judul": "Penjelasan atas Volatilitas Transaksi",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/695696a8b6_deab928b32.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:56:52",
-      "kode": "IDEA",
-      "no_pengumuman": "01.234/AG/IIA/XI/2026",
-      "judul": "Penyampaian Bukti Iklan Hasil RUPS",
-      "isi": "",
-      "kategori": [
-        "RUPS"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b51b1183b1_a8177d7c9c.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:45:41",
-      "kode": "BJTM",
-      "no_pengumuman": "065/25/CSE/CMAI/Srt",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/add08cf172_fd74cd1244.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:43:50",
-      "kode": "IDEA",
-      "no_pengumuman": "01.233/AG/IIA/XI/2026",
-      "judul": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b65ce114c6_09542c913d.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:40:06",
-      "kode": "AKPI",
-      "no_pengumuman": "LK/13112026/0003/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-3963-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:38:47",
-      "kode": "GULA",
-      "no_pengumuman": "48/AG-OJK/XI/2026",
-      "judul": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/6a2a6eafbe_799825c44b.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:37:49",
-      "kode": "BJTM",
-      "no_pengumuman": "065/24/CSE/CMAI/Srt",
-      "judul": "Laporan Bulanan Registrasi Pemegang Efek (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/5ef1646b1a_0930e52edb.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:35:28",
-      "kode": "DGIK",
-      "no_pengumuman": "LK/13112026/0002/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-4569-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:18:55",
-      "kode": "ZP",
-      "no_pengumuman": "038/ECD-MSI/XI/2026",
-      "judul": "Laporan Jumlah Structured Warrant Beredar",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8e5c21eea9_2a39d27184.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T09:16:53",
-      "kode": "MTLA",
-      "no_pengumuman": "LK/13112026/0001/1",
-      "judul": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13112026-3585-00.pdf-0.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T08:53:40",
-      "kode": "MEDC",
-      "no_pengumuman": "EXT-005/LEGC/INA/MEDC/XI/2026",
-      "judul": "Pengumuman Kurs Tengah BI untuk Dividen Intermim 2026",
-      "isi": "",
-      "kategori": [
-        "DIVIDEN"
-      ],
-      "tipe": "good",
-      "bobot": 6,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/a60d2f2a86_4a6d1ca79d.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T08:27:35",
-      "kode": "FASW",
-      "no_pengumuman": "103/FSW/CS/XI/2026",
-      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4bddd36dd6_3a42318e84.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T08:26:06",
-      "kode": "UCID",
-      "no_pengumuman": "534/COR-SEC/UCID/XI/2026",
-      "judul": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
-      "isi": "",
-      "kategori": [
-        "RUPSLB"
-      ],
-      "tipe": "neutral",
-      "bobot": 4,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/41f58fa37a_95f20af906.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T07:17:18",
-      "kode": "TOPS",
-      "no_pengumuman": "010",
-      "judul": "Penjelasan atas Permintaan Penjelasan Bursa",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/7ccb8b5848_a3d9930dc8.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T05:49:30",
-      "kode": "GTRA",
-      "no_pengumuman": "448/GT-CORSEC/XI/2026",
-      "judul": "Pemanggilan Rapat Umum Pemegang Saham Independen",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/59aeeb6ed0_20034db336.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T04:24:22",
-      "kode": "TRUE",
-      "no_pengumuman": "186/TD/XI/2026",
-      "judul": "Rencana Penyelenggaraan Public Expose - Tahunan (KOREKSI)",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e109b08cbc_e45fa874f7.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T04:04:08",
-      "kode": "KDTN",
-      "no_pengumuman": "150/PSP-CORSEC/LO/XI/2026",
-      "judul": "Penjelasan atas Volatilitas Transaksi",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/434e2f5f8b_6cf763dfc2.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T02:29:55",
-      "kode": "PGUN",
-      "no_pengumuman": "115/DIR-PG/EXT-CORSEC/XI/2026",
-      "judul": "Perubahan Corporate Secretary",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/94f05b6158_21d7f750ef.pdf"
-    },
-    {
-      "tanggal": "2026-11-13T00:00:13",
-      "kode": "MMIX",
-      "no_pengumuman": "052/MMI-CORP/XI/2026",
-      "judul": "Laporan Keterbukaan Informasi Terkait Perubahan Struktur Kepemilikan Saham dan Transaksi Pembelian Saham",
-      "isi": "",
-      "kategori": [
-        "PUBLIKASI"
-      ],
-      "tipe": "neutral",
-      "bobot": 2,
-      "lampiran": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/acba39552f_547417999c.pdf"
     }
   ]
 }
